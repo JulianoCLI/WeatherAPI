@@ -1,0 +1,11 @@
+# Weather API Configuration
+weather.api.key=YOUR_API_KEY_HERE
+weather.api.url=https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/
+
+# Redis Configuration (if using Redis cache)
+# spring.data.redis.host=localhost
+# spring.data.redis.port=6379
+
+# Rate Limit Configuration
+app.rate-limit.requests=10
+app.rate-limit.window-minutes=1
